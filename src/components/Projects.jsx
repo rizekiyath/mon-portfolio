@@ -9,7 +9,7 @@ const projets = [
     titre: 'Portfolio Personnel',
     description: 'Mon portfolio développé avec React.js et Tailwind CSS. Design moderne dark mode.',
     tags: ['React', 'Tailwind CSS', 'Vite'],
-    demo: '#',
+    demo: 'https://rkportfolio-eta.vercel.app/',
   },
   { image:projet2,
     titre: 'NFT-Landing Page ',
