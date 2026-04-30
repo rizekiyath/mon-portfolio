@@ -33,19 +33,7 @@ function Footer() {
             RK<span className="text-white">Dev</span>
           </span>
 
-          {/* Liens de navigation — au centre sur desktop */}
-          <ul className="flex flex-wrap justify-center md:justify-center gap-4 md:gap-6">
-            {liens.map((lien) => (
-              <li key={lien}>
-                <a
-                  href={`#${lien}`}
-                  className="text-gray-500 hover:text-[#c9a96e] text-sm tracking-wide transition-colors duration-300"
-                >
-                  {lien}
-                </a>
-              </li>
-            ))}
-          </ul>
+          
 
           {/* Réseaux sociaux — à droite sur desktop */}
           <div className="flex gap-4 flex-wrap justify-center md:justify-end .flex-shrink-0">
