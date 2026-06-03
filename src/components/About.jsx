@@ -70,7 +70,7 @@ function About() {
 
           <p className="text-gray-400 leading-relaxed">
             Je suis <span className="text-white font-semibold">Rizekiyath GANGBO</span>,
-            développeure frontend basée à Cotonou, Bénin.
+            développeuse frontend basée à Cotonou, Bénin.
             Passionnée par la création d'interfaces web modernes et intuitives,
             je transforme des idées en expériences numériques élégantes.
           </p>

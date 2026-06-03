@@ -3,6 +3,11 @@ import emailjs from '@emailjs/browser'
 import { FaGithub } from 'react-icons/fa';
 import { FaFacebook } from 'react-icons/fa';
 import { FaLinkedin } from 'react-icons/fa';
+import { FaMapMarkedAlt } from 'react-icons/fa';
+import { FaEnvelope } from 'react-icons/fa';
+
+
+
 const SERVICE_ID = 'service_hf1ybq8'
 const TEMPLATE_ID = 'template_1toggt8'
 const PUBLIC_KEY = 'hDzG_1beNvbupNMwm'
@@ -75,18 +80,18 @@ function Contact() {
                         {/* Infos gauche */}
                         <div className="flex flex-col gap-8">
                             <p className="text-gray-400 leading-relaxed">
-                            Tu as un projet en tête ? Tu cherches une développeure frontend
+                            Tu as un projet en tête ? Tu cherches une développeuse frontend
                             pour ton équipe ? N'hésite pas à me contacter.
                             </p>
 
                             {/* Coordonnées */}
                             <div className="flex flex-col gap-6">
                             {[
-                                { icone: '📍', label: 'Localisation', valeur: 'Cotonou, Bénin' },
-                                { icone: '📧', label: 'Email', valeur: 'abebigangbo@gmail.com' },
+                                { icone:<FaMapMarkedAlt size={24} /> , label: 'Localisation', valeur: 'Cotonou, Bénin' },
+                                { icone: <FaEnvelope size={24} />, label: 'Email', valeur: 'abebigangbo@gmail.com' },
                             ].map((info) => (
                                 <div key={info.label} className="flex items-center gap-4">
-                                <span className="text-2xl">{info.icone}</span>
+                                <span className="text-[#c9a96e]">{info.icone}</span>
                                 <div>
                                     <p className="text-gray-500 text-xs uppercase tracking-widest">
                                     {info.label}
